@@ -26,7 +26,7 @@ Standard Readme is designed for open source libraries. Although it’s [historic
 	- [Usage](#usage)
 		- [Generator](#generator)
 	- [Badge](#badge)
-	- [Example Readmes](#example-readmes)
+	- [Example READMEs](#example-readmes)
 	- [Related Efforts](#related-efforts)
 	- [Maintainers](#maintainers)
 	- [Contributing](#contributing)
@@ -74,7 +74,7 @@ $ npm install --global standard-readme-spec
 This is only a documentation package. You can print out [spec.md](spec.md) to your console:
 
 ```sh
-$ standard-readme-spec
+$ standard-readme
 # Prints out the standard-readme spec
 ```
 
@@ -88,13 +88,17 @@ If your README is compliant with Standard-Readme and you're on GitHub, it would 
 
 [![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 
+This badge uses Shields.io, a popular service for generating customizable badges for GitHub projects and documentation.
+
+It is generally recommended to place badges near the top of your README so that important project information is immediately visible to readers. Avoid adding too many badges, as excessive badges can make a README look cluttered and reduce readability.
+
 To add in Markdown format, use this code:
 
 ```
 [![standard-readme compliant](https://img.shields.io/badge/readme%20style-standard-brightgreen.svg?style=flat-square)](https://github.com/RichardLitt/standard-readme)
 ```
 
-## Example Readmes
+## Example READMEs
 
 To see how the specification has been applied, see the [example-readmes](example-readmes/).
 
